@@ -58,6 +58,9 @@
   .card:hover{border-color:#39415a;transform:translateY(-2px)}
   .card h3{margin:0 0 6px;font-size:17.5px;letter-spacing:-.01em}
   .card p{margin:0 0 14px;color:var(--muted);font-size:14.5px;flex:1}
+  .card img{width:100%;height:172px;object-fit:cover;object-position:top center;border-radius:11px;margin-bottom:16px;border:1px solid var(--line);background:#0b0d12}
+  .live{display:inline-flex;align-items:center;gap:7px;margin-top:14px;font-size:13px;font-weight:700;color:var(--gold-soft)}
+  .live:hover{text-decoration:underline}
   .tags{display:flex;flex-wrap:wrap;gap:7px}
   .tag{font-size:11px;letter-spacing:.05em;text-transform:uppercase;font-weight:700;
     color:var(--gold-soft);background:rgba(201,162,39,.1);border:1px solid rgba(201,162,39,.25);
@@ -118,8 +121,8 @@
     <h2>Ce que je livre</h2>
     <p class="lead">Des produits qui tournent en production, utilisés par des structures réelles : ONG, exploitations agricoles, établissements scolaires, communautés religieuses.</p>
     <div class="stats">
-      <div class="stat"><b>10+</b><span>projets livrés</span></div>
-      <div class="stat"><b>4</b><span>SaaS en production</span></div>
+      <div class="stat"><b>12</b><span>projets et offres en ligne</span></div>
+      <div class="stat"><b>4</b><span>SaaS consultables en ligne</span></div>
       <div class="stat"><b>3</b><span>plateformes de déploiement</span></div>
       <div class="stat"><b>1</b><span>interlocuteur, de A à Z</span></div>
     </div>
@@ -134,15 +137,27 @@
 
     <div class="grid">
       <article class="card">
+        <a href="https://carnetp.suiviprovende.app/app" target="_blank" rel="noopener"><img src="assets/carnetp.png" alt="Carnet du Poulailler — écran de connexion"></a>
         <h3>Carnet du Poulailler</h3>
         <p>SaaS multi-tenant de suivi d'exploitation avicole : stocks, facturation, rapports financiers en PDF. Données isolées par exploitation.</p>
         <div class="tags"><span class="tag">SaaS</span><span class="tag">Supabase</span><span class="tag">PDF</span></div>
+        <a class="live" href="https://carnetp.suiviprovende.app/app" target="_blank" rel="noopener">Voir en ligne →</a>
       </article>
 
       <article class="card">
+        <a href="https://suiviprovende.app" target="_blank" rel="noopener"><img src="assets/suiviprovende.png" alt="Suivi Provende — page d'accueil"></a>
         <h3>Suivi Provende</h3>
         <p>Gestion d'atelier d'aliments pour bétail : matières premières, formules au millier de kg, coût de revient, calendrier de production et alertes de rupture.</p>
         <div class="tags"><span class="tag">SaaS</span><span class="tag">MCP</span><span class="tag">IA</span></div>
+        <a class="live" href="https://suiviprovende.app" target="_blank" rel="noopener">Voir en ligne →</a>
+      </article>
+
+      <article class="card">
+        <a href="https://daderezo-api-nine.vercel.app" target="_blank" rel="noopener"><img src="assets/daderezo.png" alt="Daderezo — supervision réseau"></a>
+        <h3>Daderezo</h3>
+        <p>Supervision, sécurité et contrôle actif des réseaux locaux par IA : détection d'anomalies multi-box et multi-hub, tableau de bord opérationnel.</p>
+        <div class="tags"><span class="tag">Cybersécurité</span><span class="tag">IA</span><span class="tag">Réseau</span></div>
+        <a class="live" href="https://daderezo-api-nine.vercel.app" target="_blank" rel="noopener">Voir en ligne →</a>
       </article>
 
       <article class="card">
@@ -191,6 +206,14 @@
         <h3>Association Debout et Resplendis</h3>
         <p>Site institutionnel d'une ONG : présentation des missions, actualités, contact et appels à soutien.</p>
         <div class="tags"><span class="tag">Site vitrine</span><span class="tag">ONG</span></div>
+      </article>
+
+      <article class="card">
+        <a href="https://boguimaurice-dev.github.io/offre-securite-applications/" target="_blank" rel="noopener"><img src="assets/offre-securite.png" alt="Offre de sécurisation d'applications"></a>
+        <h3>Audit &amp; durcissement d'applications</h3>
+        <p>Offre structurée : diagnostic, durcissement (authentification, rôles, double validation des opérations financières, journal d'audit), formation et suivi mensuel.</p>
+        <div class="tags"><span class="tag">Sécurité</span><span class="tag">Audit</span><span class="tag">Offre</span></div>
+        <a class="live" href="https://boguimaurice-dev.github.io/offre-securite-applications/" target="_blank" rel="noopener">Voir l'offre →</a>
       </article>
 
       <article class="card">
