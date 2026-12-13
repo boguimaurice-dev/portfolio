@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M'Boua Bogui Bony Maurice — Développeur Web &amp; Solutions Digitales</title>
+<meta name="description" content="Développeur full-stack freelance à Bouaké, Côte d'Ivoire. SaaS multi-tenant, applications web, automatisation et intégration d'IA pour le marché francophone africain.">
+<meta property="og:title" content="M'Boua Bogui Bony Maurice — Développeur Web & Solutions Digitales">
+<meta property="og:description" content="SaaS, sites web et outils propulsés par l'IA pour le marché francophone africain. Conception, développement, déploiement, maintenance.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0d0f14">
+<style>
+  :root{
+    --ink:#0d0f14; --ink2:#141821; --card:#171b25; --line:#262c3a;
+    --txt:#e8eaf0; --muted:#9aa3b8; --gold:#c9a227; --gold-soft:#f0d98c;
+    --violet:#8b7cf6;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--ink);color:var(--txt);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+
+  /* ---------- HERO ---------- */
+  header{padding:72px 0 56px;border-bottom:1px solid var(--line);
+    background:radial-gradient(900px 420px at 15% -10%,rgba(201,162,39,.12) 0%,transparent 60%),
+               radial-gradient(700px 380px at 90% 0%,rgba(139,124,246,.12) 0%,transparent 55%)}
+  .eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:700}
+  h1{font-size:clamp(30px,5vw,52px);line-height:1.08;letter-spacing:-.025em;margin:14px 0 0;font-weight:800}
+  .role{font-size:clamp(17px,2.4vw,22px);color:var(--gold-soft);margin:10px 0 0;font-weight:600}
+  .pitch{color:var(--muted);max-width:660px;margin:18px 0 0;font-size:17px}
+  .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;font-size:13.5px;color:var(--muted)}
+  .meta span{border:1px solid var(--line);border-radius:999px;padding:6px 13px;background:rgba(255,255,255,.02)}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:11px;
+    font-weight:700;font-size:14.5px;border:1px solid transparent;transition:transform .15s,opacity .15s}
+  .btn:hover{transform:translateY(-1px);opacity:.92}
+  .btn-main{background:var(--gold);color:#14110a}
+  .btn-ghost{border-color:var(--line);color:var(--txt);background:rgba(255,255,255,.02)}
+  .btn-wa{background:#1f8f4e;color:#fff}
+
+  /* ---------- SECTIONS ---------- */
+  section{padding:64px 0;border-bottom:1px solid var(--line)}
+  .kicker{font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  h2{font-size:clamp(23px,3.2vw,32px);letter-spacing:-.02em;margin:8px 0 6px;font-weight:800}
+  .lead{color:var(--muted);max-width:680px;margin:0 0 26px}
+
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:34px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .stat b{display:block;font-size:26px;color:var(--gold-soft);letter-spacing:-.02em}
+  .stat span{font-size:12.5px;color:var(--muted)}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;
+    display:flex;flex-direction:column;transition:border-color .18s,transform .18s}
+  .card:hover{border-color:#39415a;transform:translateY(-2px)}
+  .card h3{margin:0 0 6px;font-size:17.5px;letter-spacing:-.01em}
+  .card p{margin:0 0 14px;color:var(--muted);font-size:14.5px;flex:1}
+  .tags{display:flex;flex-wrap:wrap;gap:7px}
+  .tag{font-size:11px;letter-spacing:.05em;text-transform:uppercase;font-weight:700;
+    color:var(--gold-soft);background:rgba(201,162,39,.1);border:1px solid rgba(201,162,39,.25);
+    border-radius:6px;padding:4px 8px}
+
+  .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .skill{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .skill h4{margin:0 0 10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+  .skill ul{margin:0;padding-left:18px;color:var(--muted);font-size:14.5px}
+  .skill li{margin:4px 0}
+
+  .timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line)}
+  .timeline li{position:relative;padding:0 0 22px 22px;color:var(--muted)}
+  .timeline li:before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;
+    border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(201,162,39,.14)}
+  .timeline b{color:var(--txt);display:block;font-size:15.5px}
+
+  footer{padding:56px 0 64px;text-align:center}
+  footer .big{font-size:clamp(22px,3.4vw,30px);font-weight:800;letter-spacing:-.02em;margin:0 0 10px}
+  footer p{color:var(--muted);margin:0 0 24px}
+  .foot-links{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:26px;font-size:13.5px;color:var(--muted)}
+  .foot-links a{border:1px solid var(--line);border-radius:9px;padding:9px 14px;background:rgba(255,255,255,.02)}
+  .foot-links a:hover{border-color:#39415a;color:var(--txt)}
+  .note{margin-top:26px;font-size:12px;color:#6b7488}
+
+  @media(max-width:620px){
+    header{padding:48px 0 40px}
+    section{padding:48px 0}
+    .grid{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Freelance · Bouaké, Côte d'Ivoire</div>
+    <h1>M'Boua Bogui Bony Maurice</h1>
+    <p class="role">Développeur Web &amp; Solutions Digitales</p>
+    <p class="pitch">Je conçois des SaaS, des sites et des outils propulsés par l'IA pour le marché francophone africain — de la conception au déploiement, puis la maintenance. Autonome, rigoureux, et habitué aux projets exigeants.</p>
+    <div class="meta">
+      <span>SaaS multi-tenant</span>
+      <span>Supabase &amp; PostgreSQL</span>
+      <span>Automatisation &amp; IA</span>
+      <span>Disponible à distance</span>
+    </div>
+    <div class="cta">
+      <a class="btn btn-wa" href="https://wa.me/2250151740187" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+      <a class="btn btn-main" href="mailto:boguimaurice@gmail.com">Demander un devis</a>
+      <a class="btn btn-ghost" href="https://github.com/boguimaurice-dev" target="_blank" rel="noopener">Voir GitHub</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">En chiffres</div>
+    <h2>Ce que je livre</h2>
+    <p class="lead">Des produits qui tournent en production, utilisés par des structures réelles : ONG, exploitations agricoles, établissements scolaires, communautés religieuses.</p>
+    <div class="stats">
+      <div class="stat"><b>10+</b><span>projets livrés</span></div>
+      <div class="stat"><b>4</b><span>SaaS en production</span></div>
+      <div class="stat"><b>3</b><span>plateformes de déploiement</span></div>
+      <div class="stat"><b>1</b><span>interlocuteur, de A à Z</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="projets">
+  <div class="wrap">
+    <div class="kicker">Réalisations</div>
+    <h2>Projets</h2>
+    <p class="lead">Une sélection de plateformes conçues, développées et mises en ligne.</p>
+
+    <div class="grid">
+      <article class="card">
+        <h3>Carnet du Poulailler</h3>
+        <p>SaaS multi-tenant de suivi d'exploitation avicole : stocks, facturation, rapports financiers en PDF. Données isolées par exploitation.</p>
+        <div class="tags"><span class="tag">SaaS</span><span class="tag">Supabase</span><span class="tag">PDF</span></div>
+      </article>
+
+      <article class="card">
+        <h3>Suivi Provende</h3>
+        <p>Gestion d'atelier d'aliments pour bétail : matières premières, formules au millier de kg, coût de revient, calendrier de production et alertes de rupture.</p>
+        <div class="tags"><span class="tag">SaaS</span><span class="tag">MCP</span><span class="tag">IA</span></div>
+      </article>
+
+      <article class="card">
+        <h3>BTP Smart · Cockpit Chantier</h3>
+        <p>SaaS de gestion de chantier : suivi d'avancement, intervenants, coûts. Infrastructure partagée avec Carnet du Poulailler.</p>
+        <div class="tags"><span class="tag">SaaS</span><span class="tag">Multi-tenant</span></div>
+      </article>
+
+      <article class="card">
+        <h3>DevisBTP IA</h3>
+        <p>Génération de devis assistée par IA pour le secteur du bâtiment en Afrique de l'Ouest : description du chantier, chiffrage, document final.</p>
+        <div class="tags"><span class="tag">IA</span><span class="tag">BTP</span></div>
+      </article>
+
+      <article class="card">
+        <h3>ETUDES+</h3>
+        <p>Plateforme EdTech pour élèves du primaire en Afrique francophone, avec gestion des paiements multi-devises.</p>
+        <div class="tags"><span class="tag">EdTech</span><span class="tag">Paiements</span></div>
+      </article>
+
+      <article class="card">
+        <h3>Agent Orchestrateur Catholique</h3>
+        <p>Plateforme multi-agents IA dédiée à la théologie catholique : base documentaire, réponses sourcées, assistant d'étude.</p>
+        <div class="tags"><span class="tag">IA</span><span class="tag">RAG</span><span class="tag">Théologie</span></div>
+      </article>
+
+      <article class="card">
+        <h3>Liturgie des Heures</h3>
+        <p>Application de chants liturgiques : tons de psaumes, antiennes, studio d'accompagnement. Pensée pour l'usage quotidien en communauté.</p>
+        <div class="tags"><span class="tag">Audio</span><span class="tag">Liturgie</span></div>
+      </article>
+
+      <article class="card">
+        <h3>DadeRealStudio</h3>
+        <p>Générateur de scripts vidéo viraux assisté par IA, pour créateurs de contenu francophones.</p>
+        <div class="tags"><span class="tag">IA</span><span class="tag">Contenu</span></div>
+      </article>
+
+      <article class="card">
+        <h3>FreelanceAgent IA</h3>
+        <p>Automatisation de la prospection et du suivi freelance, intégrant l'API Claude pour la rédaction et la relance.</p>
+        <div class="tags"><span class="tag">Automatisation</span><span class="tag">API IA</span></div>
+      </article>
+
+      <article class="card">
+        <h3>Association Debout et Resplendis</h3>
+        <p>Site institutionnel d'une ONG : présentation des missions, actualités, contact et appels à soutien.</p>
+        <div class="tags"><span class="tag">Site vitrine</span><span class="tag">ONG</span></div>
+      </article>
+
+      <article class="card">
+        <h3>Dadé Bureautique</h3>
+        <p>Services bureautiques indépendants : documents professionnels, certificats, rapports et supports de formation.</p>
+        <div class="tags"><span class="tag">Services</span><span class="tag">Documentation</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="competences">
+  <div class="wrap">
+    <div class="kicker">Compétences</div>
+    <h2>Boîte à outils</h2>
+    <p class="lead">Ce que je maîtrise assez pour livrer seul, sans sous-traitance.</p>
+    <div class="skills">
+      <div class="skill">
+        <h4>Frontend</h4>
+        <ul><li>HTML, CSS, JavaScript</li><li>React, interfaces responsives</li><li>Intégration de maquettes</li></ul>
+      </div>
+      <div class="skill">
+        <h4>Backend &amp; données</h4>
+        <ul><li>Supabase : PostgreSQL, RLS, fonctions</li><li>Authentification et rôles</li><li>Conception multi-tenant</li></ul>
+      </div>
+      <div class="skill">
+        <h4>Déploiement</h4>
+        <ul><li>GitHub, Git</li><li>Vercel (déploiement continu)</li><li>GitHub Pages, DNS</li></ul>
+      </div>
+      <div class="skill">
+        <h4>E-commerce &amp; ERP</h4>
+        <ul><li>WordPress, WooCommerce</li><li>Shopify</li><li>Odoo</li></ul>
+      </div>
+      <div class="skill">
+        <h4>Automatisation &amp; IA</h4>
+        <ul><li>Python, FFmpeg, traitement vidéo</li><li>Intégration d'API IA (Claude)</li><li>Chatbots et agents</li></ul>
+      </div>
+      <div class="skill">
+        <h4>Sécurité</h4>
+        <ul><li>OWASP, tests en environnement légal</li><li>Durcissement d'authentification</li><li>Traçabilité et audit</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="parcours">
+  <div class="wrap">
+    <div class="kicker">Parcours</div>
+    <h2>Formation &amp; apprentissage continu</h2>
+    <ul class="timeline">
+      <li><b>Licence de théologie — en préparation</b>Mémoire sur les modes de présence du Christ dans la liturgie.</li>
+      <li><b>Certification Cisco CCNA 200-301 — en préparation</b>Administration réseau, routage et commutation.</li>
+      <li><b>Cybersécurité — autodidacte</b>OWASP, DVWA, TryHackMe, GitHub Copilot.</li>
+      <li><b>Développement full-stack — autodidacte</b>Apprentissage par projets réels, en production.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="big">Un projet à construire ?</p>
+    <p>Site web, SaaS, automatisation ou intégration d'IA — je réponds sous 24 h.</p>
+    <div class="cta" style="justify-content:center">
+      <a class="btn btn-wa" href="https://wa.me/2250151740187" target="_blank" rel="noopener">WhatsApp : 01 51 74 01 87</a>
+      <a class="btn btn-main" href="mailto:boguimaurice@gmail.com">boguimaurice@gmail.com</a>
+    </div>
+    <div class="foot-links">
+      <a href="https://github.com/boguimaurice-dev" target="_blank" rel="noopener">GitHub</a>
+      <a href="#projets">Projets</a>
+      <a href="#competences">Compétences</a>
+      <a href="#parcours">Parcours</a>
+    </div>
+    <p class="note">© 2026 M'Boua Bogui Bony Maurice — Bouaké, Côte d'Ivoire</p>
+  </div>
+</footer>
+
+</body>
+</html>
